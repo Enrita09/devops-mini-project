@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/enrita09docker/devops-mini-project.git'
+                    url: 'https://github.com/Enrita09/devops-mini-project.git'
             }
         }
 
