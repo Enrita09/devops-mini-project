@@ -14,7 +14,7 @@ const version = process.env.APP_VERSION || "1.0";
 
 app.get("/", (req, res) => {
     requests.inc();
-    res.send(`<h1>DevOps Mini Project</h1>
+    res.send(`<h1>DevOps Mini Project- Updated Version</h1>
     <p>Application Running Successfully</p>
     <p>Version: ${version}</p>`);
 });
