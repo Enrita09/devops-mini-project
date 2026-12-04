@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: enrita09docker/devops-mini-project:46ed98d62143048df6a159cff8cbc871f8c694d6
+          image: enrita09docker/devops-mini-project:8b104849d95dbbbd75a268fd66404f6a1739d376
           ports:
             - containerPort: 3000
           env:
